@@ -5,7 +5,7 @@
 Este projeto tem como objetivo prever o risco de saúde de estudantes utilizando técnicas de Machine Learning. A classificação é realizada a partir de informações relacionadas aos hábitos de vida, características físicas e indicadores de saúde dos estudantes.
 
 O projeto foi desenvolvido em Python utilizando bibliotecas para manipulação de dados, visualização e aprendizado de máquina.
-
+2
 ---
 
 ## 📊 Dataset
